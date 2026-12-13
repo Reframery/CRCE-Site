@@ -57,6 +57,19 @@ export const coreTeam: Person[] = [
     image: tabithaLothian.src,
     bio: "Tabitha Lothian is a Project Manager at McMaster University, supporting research, program development, and community-based initiatives with Reframery and the Centre for Community-Oriented Entrepreneurship.",
   },
+  {
+    name: "Chamathi Serasinghe",
+    role: "Research Coordinator",
+    email: "serasinc@mcmaster.ca",
+    linkedin: "https://www.linkedin.com/in/chamathi-serasinghe-70b705228/",
+    details: [
+      "Masters of Sociology, University of Ottawa",
+      "Research Coordinator, Reframery",
+    ],
+    image:
+      "C:\\Users\\prish\\OneDrive\\Desktop\\CRCE-Site\\src\\images\\people\\Chamathi.png",
+    bio: "Chamathi Serasinghe is a Research Coordinator at McMaster University, supporting research and community-based initiatives with Reframery and the Centre for Community-Oriented Entrepreneurship.",
+  },
 ]
 
 export const internalAdvisory: Person[] = [

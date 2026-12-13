@@ -1,5 +1,6 @@
 import tabithaLothian from "@/images/student-training/tabitha-lothian.jpg"
 import diyashah from "@/images/student-training/diya-shah.jpg"
+import Chamathi from "@/images/student-training/Chamathi.png"
 
 export type Person = {
   name: string
@@ -66,8 +67,7 @@ export const coreTeam: Person[] = [
       "Masters of Sociology, University of Ottawa",
       "Research Coordinator, Reframery",
     ],
-    image:
-      "C:\\Users\\prish\\OneDrive\\Desktop\\CRCE-Site\\src\\images\\people\\Chamathi.png",
+    image: Chamathi.src,
     bio: "Chamathi Serasinghe is a Research Coordinator at McMaster University, supporting research and community-based initiatives with Reframery and the Centre for Community-Oriented Entrepreneurship.",
   },
 ]

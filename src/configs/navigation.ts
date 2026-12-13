@@ -45,7 +45,12 @@ export const siteLinks: NavItem[] = [
       { label: "Newsletter", pathname: "/newsletter" },
     ],
   },
-  { label: "Events", pathname: "/upcoming-conferences" },
+    {
+    label: "Events",
+    children: [
+      { label: "Conference-2026", pathname: "/upcoming-conferences" },
+    ],
+  },
   { label: "Donate", pathname: "/Donate" },
   { label: "Contact Us", pathname: "/contact" },
 ];

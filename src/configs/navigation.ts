@@ -48,7 +48,8 @@ export const siteLinks: NavItem[] = [
     {
     label: "Events",
     children: [
-      { label: "Conference-2026", pathname: "/upcoming-conferences" },
+      { label: "Entrepreneurship in the Global Majority Conference — 2026", pathname: "/upcoming-conferences" },
+      { label: "Documentary Release", pathname: "https://crce-events.ca/" },
     ],
   },
   { label: "Donate", pathname: "/Donate" },

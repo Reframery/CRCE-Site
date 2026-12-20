@@ -1,12 +1,12 @@
 ---
-// src/pages/Awards.astro — an Astro PAGE.
+// src/pages/awards.astro — an Astro PAGE. Save it as lowercase "awards.astro"
+// inside src/pages/ so the route is /awards (a capitalised file name gives /Awards).
 // IMPORTANT: only frontmatter (this block) + markup below. No component definitions here.
-// The React UI lives in:
-//     src/components/awards/AwardsPage.tsx   (copy of src/exports/AwardsPage.tsx)
-// Adjust the import path below if you put the component somewhere else.
+// The React UI lives flat in components:
+//     src/components/AwardsPage.tsx   (copy of src/exports/AwardsPage.tsx)
 import Layout from "@/layouts/Layout.astro";
 import { SITE_DESCRIPTION } from "@/configs/site.ts";
-import AwardsPage from "@/components/awards/AwardsPage";
+import AwardsPage from "@/components/AwardsPage";
 ---
 
 <Layout title="Awards & Honours" description={SITE_DESCRIPTION}>

@@ -1,12 +1,12 @@
 ---
-// src/pages/Speaking.astro — an Astro PAGE.
+// src/pages/speaking.astro — an Astro PAGE. Save it as lowercase "speaking.astro"
+// inside src/pages/ so the route is /speaking.
 // IMPORTANT: only frontmatter (this block) + markup below. No component definitions here.
-// The React UI lives in:
-//     src/components/speaking/SpeakingPage.tsx   (copy of src/exports/SpeakingPage.tsx)
-// Adjust the import path below if you put the component somewhere else.
+// The React UI lives flat in components:
+//     src/components/SpeakingPage.tsx   (copy of src/exports/SpeakingPage.tsx)
 import Layout from "@/layouts/Layout.astro";
 import { SITE_DESCRIPTION } from "@/configs/site.ts";
-import SpeakingPage from "@/components/speaking/SpeakingPage";
+import SpeakingPage from "@/components/SpeakingPage";
 ---
 
 <Layout title="Speaking Engagements" description={SITE_DESCRIPTION}>

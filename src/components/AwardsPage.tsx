@@ -4,7 +4,7 @@ import { ArrowRight, Award, MapPin, Medal, Presentation, Star, Trophy } from 'lu
 
 // ─────────────────────────────────────────────────────────────
 // CRCE — Awards & Honours page · self-contained React component (TypeScript)
-// Drop into your Astro/Vite project as: src/components/awards/AwardsPage.tsx
+// Drop into your Astro/Vite project as: src/components/AwardsPage.tsx
 // Page wrapper: src/exports/awards.astro
 // Requires: react, framer-motion, lucide-react, tailwindcss
 // Fonts (same as crce.info): Roboto + Roboto Condensed — add the Google Fonts

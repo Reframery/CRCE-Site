@@ -36,6 +36,7 @@ export const siteLinks: NavItem[] = [
     children: [
       { label: "Publications", pathname: "/publications" },
       { label: "Funding", pathname: "/funding" },
+      { label: "Awards & Honours", pathname: "/awards" },
     ],
   },
   {

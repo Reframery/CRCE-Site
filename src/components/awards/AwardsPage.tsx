@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import type { CSSProperties, ComponentType, MouseEvent, ReactNode, SVGProps } from 'react';
+import type { ComponentType, MouseEvent, ReactNode, SVGProps } from 'react';
 import { ArrowRight, Award, MapPin, Medal, Presentation, Star, Trophy } from 'lucide-react';
 
 // ─────────────────────────────────────────────────────────────
@@ -111,8 +111,10 @@ const staggerCards = {
 
 const liftHover = { y: -9, scale: 1.012, transition: { duration: 0.4, ease: EASE } };
 
-const cardRest = (): CSSProperties => ({ borderColor: BORDER_REST, boxShadow: SHADOW_CARD });
-const cardHover = (): CSSProperties => ({ borderColor: BORDER_HOVER, boxShadow: SHADOW_CARD_HOVER });
+// No explicit CSSProperties annotation: framer-motion's MotionStyle rejects the
+// `| undefined` optional props that appear under exactOptionalPropertyTypes.
+const cardRest = () => ({ borderColor: BORDER_REST, boxShadow: SHADOW_CARD });
+const cardHover = () => ({ borderColor: BORDER_HOVER, boxShadow: SHADOW_CARD_HOVER });
 
 function hoverCard(event: MouseEvent<HTMLElement>) {
   Object.assign(event.currentTarget.style, cardHover());

@@ -1,12 +1,14 @@
 ---
-// src/pages/speaking.astro — an Astro PAGE. Save it as lowercase "speaking.astro"
-// inside src/pages/ so the route is /speaking.
+// src/pages/speaking-engagements.astro — an Astro PAGE.
+// The route comes from the file name: save it inside src/pages/ as
+// "speaking-engagements.astro" to get /speaking-engagements (lowercase).
+// The frontmatter MUST be closed with a second "---" line before any markup.
 // IMPORTANT: only frontmatter (this block) + markup below. No component definitions here.
 // The React UI lives flat in components:
 //     src/components/SpeakingPage.tsx   (copy of src/exports/SpeakingPage.tsx)
-import Layout from "@/layouts/Layout.astro"
-import { SITE_DESCRIPTION } from "@/configs/site.ts"
-import SpeakingPage from "@/components/SpeakingPage"
+import Layout from "@/layouts/Layout.astro";
+import { SITE_DESCRIPTION } from "@/configs/site.ts";
+import SpeakingPage from "@/components/SpeakingPage";
 ---
 
 <Layout title="Speaking Engagements" description={SITE_DESCRIPTION}>
@@ -26,7 +28,6 @@ import SpeakingPage from "@/components/SpeakingPage"
   .speaking-page h1,
   .speaking-page h2,
   .speaking-page h3 {
-    font-family:
-      "Roboto Condensed", "Roboto", ui-sans-serif, system-ui, sans-serif;
+    font-family: "Roboto Condensed", "Roboto", ui-sans-serif, system-ui, sans-serif;
   }
 </style>

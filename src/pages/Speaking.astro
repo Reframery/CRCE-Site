@@ -4,9 +4,9 @@
 // IMPORTANT: only frontmatter (this block) + markup below. No component definitions here.
 // The React UI lives flat in components:
 //     src/components/SpeakingPage.tsx   (copy of src/exports/SpeakingPage.tsx)
-import Layout from "@/layouts/Layout.astro";
-import { SITE_DESCRIPTION } from "@/configs/site.ts";
-import SpeakingPage from "@/components/SpeakingPage";
+import Layout from "@/layouts/Layout.astro"
+import { SITE_DESCRIPTION } from "@/configs/site.ts"
+import SpeakingPage from "@/components/SpeakingPage"
 ---
 
 <Layout title="Speaking Engagements" description={SITE_DESCRIPTION}>
@@ -26,6 +26,7 @@ import SpeakingPage from "@/components/SpeakingPage";
   .speaking-page h1,
   .speaking-page h2,
   .speaking-page h3 {
-    font-family: "Roboto Condensed", "Roboto", ui-sans-serif, system-ui, sans-serif;
+    font-family:
+      "Roboto Condensed", "Roboto", ui-sans-serif, system-ui, sans-serif;
   }
 </style>

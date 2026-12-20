@@ -343,7 +343,7 @@ const allStudentTeam: Person[] = [
   },
   {
     name: "Hala Arafeh",
-    role: "Former Curriculum Design and Instruction Co-Lead",
+    role: "Former Research Assistant; Curriculum Design and Instruction Co-Lead",
     email: "arafehh@mcmaster.ca",
     linkedin: "hala-arafeh",
     image:
@@ -352,7 +352,7 @@ const allStudentTeam: Person[] = [
   },
   {
     name: "Ayat Atif",
-    role: "Former Media Strategy Specialist",
+    role: "Former Research Assistant; Media Strategy Specialist",
     email: "atifa6@mcmaster.ca",
     linkedin: "ayatatif",
     image:
@@ -387,7 +387,7 @@ const allStudentTeam: Person[] = [
   },
   {
     name: "Aoife Cummins",
-    role: "Former PhD Research Assistant",
+    role: "PhD Research Assistant",
     email: "cummia2@mcmaster.ca",
     linkedin: "aoife-cummins-0a9924233",
     image:
@@ -446,15 +446,7 @@ const allStudentTeam: Person[] = [
     image: "https://reframery.org/_next/static/media/neha-kazi.59636f7b.jpg",
     bio: "Neha Kazi is incharge of the Monthly CRCE Newsletter at McMaster University, developing learning materials that advance Reframery's mission of inclusive entrepreneurship education.",
   },
-  {
-    name: "Rafi Lambert-Greene",
-    role: "Former Research & Curriculum Development Specialist",
-    email: "lamber4@mcmaster.ca",
-    linkedin: "rafi-lambert-greene",
-    image:
-      "https://reframery.org/_next/static/media/rafi-lambert-greene.4cbc7ee4.jpg",
-    bio: "Rafi Lambert-Greene is a student in the Integrated Business & Humanities Program at DeGroote School of Business with a focus on Sustainability, Global Peace and Social Justice. He develops research and curriculum materials for Reframery's entrepreneurship programs.",
-  },
+
   {
     name: "Musfirah Muzafar",
     role: "Former Business Research & Development Strategist",
@@ -484,21 +476,13 @@ const allStudentTeam: Person[] = [
   },
   {
     name: "Qi (Cassie) Ruan",
-    role: "Research Assistant",
+    role: "Former Research Assistant",
     email: "ruanq@mcmaster.ca",
     linkedin: "cassie-ruan-b87266226",
     image: "https://reframery.org/_next/static/media/qi-ruan.1009a197.jpg",
     bio: "Qi (Cassie) Ruan is a Research Assistant at McMaster University, supporting research projects that advance Reframery's mission of empowering marginalized entrepreneurs globally.",
   },
-  {
-    name: "Salina Tellis",
-    role: "Former Research & Curriculum Development Specialist",
-    email: "telliss@mcmaster.ca",
-    linkedin: "salina-tellis",
-    image:
-      "https://reframery.org/_next/static/media/salina-tellis.7e1af284.jpg",
-    bio: "As a Curriculum Research & Design Specialist, I manage multiple projects and research global business environments in order to construct and write educational, discussion-prompting case studies. In addition, I develop training materials to facilitate learning among entrepreneurial cohorts regarding principles of inclusion and social responsibility, while aligning economic, social, and environmental goals.",
-  },
+
   {
     name: "Margaux Williams-Kelly",
     role: "Former Graduate Research Assistant",
@@ -517,7 +501,7 @@ const allStudentTeam: Person[] = [
   },
   {
     name: "Mia Aamir",
-    role: "Research Assistant",
+    role: "Former Research Assistant",
     image: PLACEHOLDER + "Mia+Aamir",
     bio: "As a Research Assistant, I play a crucial role in the collection, compilation, and analysis of firsthand research data. My responsibilities include creating detailed reports based on my findings and utilizing this information to advance ongoing research projects.",
   },

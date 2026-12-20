@@ -1,0 +1,31 @@
+---
+// src/pages/Awards.astro — an Astro PAGE.
+// IMPORTANT: only frontmatter (this block) + markup below. No component definitions here.
+// The React UI lives in:
+//     src/components/awards/AwardsPage.tsx   (copy of src/exports/AwardsPage.tsx)
+// Adjust the import path below if you put the component somewhere else.
+import Layout from "@/layouts/Layout.astro";
+import { SITE_DESCRIPTION } from "@/configs/site.ts";
+import AwardsPage from "@/components/awards/AwardsPage";
+---
+
+<Layout title="Awards & Honours" description={SITE_DESCRIPTION}>
+  <main class="awards-page">
+    <AwardsPage client:load />
+  </main>
+</Layout>
+
+<!-- Same fonts as crce.info: Roboto (body) + Roboto Condensed (headings) -->
+<style is:global>
+  @import url("https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&family=Roboto+Condensed:wght@400;500;600;700;900&display=swap");
+
+  .awards-page {
+    font-family: "Roboto", ui-sans-serif, system-ui, sans-serif;
+  }
+
+  .awards-page h1,
+  .awards-page h2,
+  .awards-page h3 {
+    font-family: "Roboto Condensed", "Roboto", ui-sans-serif, system-ui, sans-serif;
+  }
+</style>

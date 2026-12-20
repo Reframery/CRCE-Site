@@ -1,0 +1,31 @@
+---
+// src/pages/Speaking.astro — an Astro PAGE.
+// IMPORTANT: only frontmatter (this block) + markup below. No component definitions here.
+// The React UI lives in:
+//     src/components/speaking/SpeakingPage.tsx   (copy of src/exports/SpeakingPage.tsx)
+// Adjust the import path below if you put the component somewhere else.
+import Layout from "@/layouts/Layout.astro";
+import { SITE_DESCRIPTION } from "@/configs/site.ts";
+import SpeakingPage from "@/components/speaking/SpeakingPage";
+---
+
+<Layout title="Speaking Engagements" description={SITE_DESCRIPTION}>
+  <main class="speaking-page">
+    <SpeakingPage client:load />
+  </main>
+</Layout>
+
+<!-- Same fonts as crce.info: Roboto (body) + Roboto Condensed (headings) -->
+<style is:global>
+  @import url("https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&family=Roboto+Condensed:wght@400;500;600;700;900&display=swap");
+
+  .speaking-page {
+    font-family: "Roboto", ui-sans-serif, system-ui, sans-serif;
+  }
+
+  .speaking-page h1,
+  .speaking-page h2,
+  .speaking-page h3 {
+    font-family: "Roboto Condensed", "Roboto", ui-sans-serif, system-ui, sans-serif;
+  }
+</style>

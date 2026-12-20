@@ -37,6 +37,7 @@ export const siteLinks: NavItem[] = [
       { label: "Publications", pathname: "/publications" },
       { label: "Funding", pathname: "/funding" },
       { label: "Awards & Honours", pathname: "/awards" },
+      { label: "Speaking Engagements", pathname: "/speaking-engagements" },
     ],
   },
   {

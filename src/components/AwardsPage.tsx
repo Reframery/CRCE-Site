@@ -48,8 +48,6 @@ const SHADOW_CARD_HOVER =
 const BORDER_REST = "rgba(253,191,56,0.3)"
 const BORDER_HOVER = "rgba(253,191,56,0.5)"
 
-const DOT_PATTERN =
-  "radial-gradient(circle, rgba(122,0,60,0.14) 1px, transparent 1px)"
 
 type AwardItem = {
   title: string

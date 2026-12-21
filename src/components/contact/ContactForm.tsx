@@ -13,7 +13,7 @@ export const ContactForm = () => {
 
   const handleSubmit = (e: React.SubmitEvent<HTMLFormElement>) => {
     e.preventDefault()
-    const mailto = `mailto:bhonig@mcmaster.ca?subject=${encodeURIComponent(formData.subject || "General Inquiry")}&body=${encodeURIComponent(`Name: ${formData.name}\nEmail: ${formData.email}\n\n${formData.message}`)}`
+    const mailto = `mailto:crce@mcmaster.ca ?subject=${encodeURIComponent(formData.subject || "General Inquiry")}&body=${encodeURIComponent(`Name: ${formData.name}\nEmail: ${formData.email}\n\n${formData.message}`)}`
     window.location.href = mailto
     setSubmitted(true)
     setTimeout(() => {

@@ -31,10 +31,10 @@ export const infoCards: Info[] = [
   {
     icon: <Mail className="h-6 w-6" />,
     title: "Email Us",
-    lines: ["bhonig@mcmaster.ca", "nafarij@mcmaster.ca"],
+    lines: ["crce@mcmaster.ca "],
     cta: {
       label: "Send Email",
-      href: "mailto:bhonig@mcmaster.ca",
+      href: "mailto:crce@mcmaster.ca",
       external: false,
     },
   },
